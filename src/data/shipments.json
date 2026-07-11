@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "origin": "Los Angeles, CA",
+    "destination": "Dallas, TX",
+    "status": "in_transit"
+  },
+  {
+    "id": 2,
+    "origin": "Seattle, WA",
+    "destination": "Chicago, IL",
+    "status": "delivered"
+  },
+  {
+    "id": 3,
+    "origin": "Miami, FL",
+    "destination": "New York, NY",
+    "status": "pending_pickup"
+  }
+]
